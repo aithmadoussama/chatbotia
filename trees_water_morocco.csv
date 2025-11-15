@@ -1,0 +1,21 @@
+species,avg_height_m,canopy_diameter_m,leaf_area_index,root_depth_m,water_need_L_per_day
+Argania spinosa,8.5,6.0,2.5,3.0,25
+Olea europaea,7.0,5.5,3.2,2.8,30
+Phoenix dactylifera,10.0,8.0,3.5,4.0,60
+Ceratonia siliqua,9.0,7.5,3.0,3.2,40
+Ficus carica,6.0,5.0,2.8,2.5,35
+Eucalyptus camaldulensis,15.0,10.0,4.0,3.5,80
+Pinus halepensis,12.0,9.0,3.6,3.8,70
+Acacia tortilis,5.5,4.5,2.2,2.0,20
+Tamarix aphylla,7.5,6.5,2.4,2.7,25
+Citrus sinensis,8.0,6.0,3.3,2.6,45
+Quercus ilex,10.5,7.0,3.5,3.5,50
+Cupressus sempervirens,9.5,6.5,3.2,3.3,40
+Populus alba,11.0,8.0,3.8,3.2,65
+Salix babylonica,10.0,7.5,4.1,3.0,75
+Prunus dulcis,6.5,5.5,2.9,2.4,30
+Pistacia atlantica,7.0,6.0,2.8,2.6,28
+Laurus nobilis,8.0,5.0,3.0,2.8,35
+Casuarina equisetifolia,14.0,8.5,3.7,3.4,70
+Tetraclinis articulata,10.0,7.0,3.1,3.2,55
+Morus alba,8.5,6.0,3.0,2.7,32
